@@ -1,6 +1,6 @@
 # Hi, I'm Bruno Pessoa
 
-**Backend & Data Engineer** | Python | FastAPI | PostgreSQL | Rio de Janeiro, Brazil (open to remote)
+**Backend & Data Engineer** | Python | FastAPI | PostgreSQL | Rio de Janeiro, Brazil
 
 I build backend systems and data pipelines that replace manual work in financial operations.
 
