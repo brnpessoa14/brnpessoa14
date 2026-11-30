@@ -1,45 +1,54 @@
-# Olá! Eu sou o Bruno Carvalho Pessoa
+# Hi, I'm Bruno Pessoa
 
-Estudante de Engenharia de Software apaixonado e focado em desenvolvimento **Full Stack**, com forte interesse em **Back-end**, **Data Analysis** e tecnologias que impulsionam inovação.
+**Backend & Data Engineer** | Python | FastAPI | PostgreSQL | Rio de Janeiro, Brazil (open to remote)
 
-## Tecnologias e Ferramentas
+I build backend systems and data pipelines that replace manual work in financial operations.
 
-<div align="center">
+## What I'm working on
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+- **Software Engineering Intern at Savvy Investimentos** (wealth management and investment advisory, Brazil). I own the firm's internal platform end to end and built a daily pipeline that ingests end-of-day positions from a custodian bank's API for 105 accounts (89 clients), replacing an estimated ~3 hours/day of manual data entry. *(Private code.)*
+- **Cortex Dev**: an automation studio that turns messy financial documents (statements, PDFs, spreadsheets) into structured data and reports with LLM agents.
+- **B.S. in Software Engineering** at Ibmec, expected June 2028.
 
-</div>
+## Featured projects
 
----
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Banca Fácil](https://github.com/brnpessoa14/estoque-banca) | Point-of-sale, inventory and reporting system for newsstands, live in production, with per-account data isolation, PIX payments and CSV export. [Live demo](https://estoque-banca.vercel.app) | Python, PostgreSQL (Neon), SQLite, Vercel |
+| [CineMatch](https://github.com/brnpessoa14/movie-match) | Native Android app to discover and rate movies with explainable recommendations, backed by a documented REST API | Kotlin, FastAPI, SQLite |
+| [Social Interpreter](https://github.com/brnpessoa14/social-interpreter) | AI accessibility tool that helps neurodivergent people understand ambiguous messages and reply with confidence (text, voice, screenshots or PDF) | JavaScript, LLM API, Whisper, Tesseract.js |
+| [painel-rh](https://github.com/brnpessoa14/painel-rh) | Daily pipeline that consolidates HR spreadsheets into a single database and feeds a Power BI dashboard | Python, SQL, Power BI |
+| [CanSat website](https://github.com/brnpessoa14/cansat) | Responsive website and registration form for Ibmec's CanSat team | React, JavaScript |
 
-## Sobre
+## Tech stack
 
-Sou estudante de **Engenharia de Software** no Ibmec-RJ, com experiências práticas em:
+- **Backend & data:** Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, SQLite, REST APIs
+- **Infra & tooling:** Docker, AWS S3, GitHub Actions, Vercel, Git
+- **Also:** JavaScript, TypeScript, Kotlin, Swift, HTML/CSS, Power BI, LLM agents (Claude, GPT)
 
-- Desenvolvimento **Full Stack**, aplicando boas práticas de código.
-- Projetos acadêmicos com **Python, SQL, HTML, CSS, JavaScript e TypeScript**.
-- Participação no **Apple Swift Student Challenge**, com um app voltado à alfabetização tecnológica.
-- Imersão no **Vale do Silício** com foco em **Inteligência Artificial aplicada ao mercado**.
-- Iniciativas sociais e voluntariado, promovendo impacto comunitário e desenvolvimento de soft skills.
+## Beyond code
 
-Veja meus repositórios: [github.com/brnpessoa14](https://github.com/brnpessoa14?tab=repositories)
+- Apple Swift Student Challenge participant, with an app focused on digital literacy
+- Technology and innovation immersions in Palo Alto (Silicon Valley) and Shanghai
+- Volunteering and social initiatives
 
----
+## Contact
 
-## Contato
+[LinkedIn](https://www.linkedin.com/in/bruno-carvalho-pessoa/) | [brn.crpa@gmail.com](mailto:brn.crpa@gmail.com)
 
-<div align="left">
+<details>
+<summary><b>Português</b></summary>
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brn.crpa@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bruno-carvalho-pessoa/)
+### Olá, eu sou o Bruno Pessoa
 
-</div>
+Engenheiro de Backend e Dados. Construo sistemas backend e pipelines de dados que substituem trabalho manual em operações financeiras.
+
+- **Estagiário de Engenharia de Software na Savvy Investimentos** (assessoria de investimentos). Sou responsável pela plataforma interna de ponta a ponta e construí um pipeline diário que importa as posições de fechamento da API de um banco custodiante para 105 contas (89 clientes), substituindo cerca de 3 horas por dia de digitação manual (estimativa).
+- **Cortex Dev**: estúdio de automação que transforma documentos financeiros bagunçados em dados estruturados e relatórios com agentes de IA.
+- **Engenharia de Software** no Ibmec, formatura prevista para junho de 2028.
+
+Projetos em destaque: Banca Fácil (frente de caixa e estoque para bancas, em produção), CineMatch (app Android com API em FastAPI), Social Interpreter (IA para acessibilidade cognitiva), painel-rh (pipeline de dados de RH com Power BI) e o site do CanSat (React).
+
+Contato: [LinkedIn](https://www.linkedin.com/in/bruno-carvalho-pessoa/) | [brn.crpa@gmail.com](mailto:brn.crpa@gmail.com)
+
+</details>
